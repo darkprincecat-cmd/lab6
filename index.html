@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Light from the heart</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="images/logo.png" width="100%">
+        </div>
+        <label class="search">
+            <input type="text" id="desktop-search" placeholder="Пошук товарів....">
+            <button class="search-button" id="desktop-search-btn"></button>
+        </label>
+
+        <div class="user">
+            <img src="images/serce.png" width="22px" height="20px" alt="">
+            <div class="cart-icon-wrapper">
+                <img src="images/koshik.png" width="35px" height="35px" alt="Кошик">
+                <span id="cart-counter" class="cart-counter">0</span>
+            </div>
+            <a href="login.html"><button class="user-in">Увійти</button> </a>
+            <img src="images/icon.png" width="44px"  alt="">
+            <button class="menu">☰</button>
+        </div>
+    </header>
+    <main>
+        <img class="present-photo" src="images/123.png" width="100%">
+        <div class="categories-row">
+            <div class="category-card">
+                <div class="card-img">
+                    <img src="images/vnutrishnij-filtr-aquael-circulator-1000-dlya-akvariuma-150-250-l.jpg" width="100%">
+                </div>
+                <div class="card-text">Фільтри</div>
+            </div>
+            <div class="category-card">
+                <div class="card-img">
+                    <img src="images/aquael-ultra-heater-50-obogrevatel-800x800.jpg" width="100%">
+                </div>
+                <div class="card-text">Обігрівачі</div>
+            </div>
+            <div class="category-card">
+                <div class="card-img">
+                    <img src="images/411_1408.jpg" width="100%">
+                </div>
+                <div class="card-text">Світильники</div>
+            </div>
+            <div class="category-card">
+                <div class="card-img">
+                    <img src="images/7914-2-1200x1200.jpg" width="100%">
+                </div>
+                <div class="card-text">Компресори</div>
+            </div>
+            <div class="category-card">
+                <div class="card-img">
+                    <img src="images/4676.600x600.jpg.webp" width="100%">
+                </div>
+                <div class="card-text">Корми</div>
+            </div>
+            <div class="category-card">
+                <div class="card-img">
+                    <img src="images/ma1-700x700.png" width="100%">
+                </div>
+                <div class="card-text">Добрива</div>
+            </div>
+        </div>
+        <label class="search2">
+            <input type="text" id="mobile-search" placeholder="Пошук товарів....">
+            <button class="search2-button" id="mobile-search-btn"></button>
+        </label>
+        <div class="shop-cont">
+            <div class="shop-categories">
+                <aside class="sidebar-filters" id="sidebar">
+                    <img class="filter-img" id="mobile-filter-toggle" src="images/filter.png">
+                    <div class="filter-group">
+                    <p>Фільтрувати за ціною:</p>
+                    <div class="price-inputs">
+                    <input type="number" id="price-min" placeholder="0" value="0">
+                     <input type="number" id="price-max" placeholder="5000" value="5000">
+                    </div>
+                    <input type="range" id="price-slider" class="range-slider" min="0" max="5000" value="5000">
+                    </div>
+                    
+                    <div class="filter-group">
+                        <p>Категорії</p>
+                        <ul>
+                            <li><label><input type="checkbox"> Фільтри</label></li>
+                            <li><label><input type="checkbox"> Компресори</label></li>
+                            <li><label><input type="checkbox"> Корми</label></li>
+                        </ul>
+                    </div>
+                </aside>
+            </div>
+            <div class="shop-card">
+                <div class="res-poshuk">
+                    Результати пошуку: "<span class="res2947" id="search-result-text">всі товари</span>"
+                </div>
+                <div class="card">
+                    <div class="card-tovar">
+                    </div>   
+                </div>
+            </div>
+        </div>
+        <div class="akcii">
+            <img src="images/50068f58-ed60-42da-a71a-87dee0ac7d9f.png" width="100%">
+            <p>Акції</p>
+            <div class="akcii-card-container">
+                <div class="akcii-card">
+
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <div class="pro-nas">
+            <img class="footer-logo" src="images/logofooter.png" width="100%">
+            <h3>Про нас</h3>
+            <p class="footer-text">Український інтернет магазин акваріумістики</p>
+            <ul class="footer-ul">
+                <a href=""><li><img src="images/Facebook_F_icon.svg.png"></li></a>
+                <a href=""><li><img src="images/Telegram_2019_Logo.svg.webp"></li></a>
+                <a href=""><li><img src="images/instagram-logo_1199-122.avif"></li></a>
+            </ul>
+        </div>
+        <details open class="kontaktu">
+            <summary><h3>Контакти</h3></summary>
+            <ul>
+                <li>Тел: +38(050)-131-0805</li>
+                <li>Моб: +38(067)-131-0805</li>
+                <li>Email: lightfromtheheart12@gmail.com</li>
+                <li>Адреса: Вінниця, м.Вінниця, Соборна 60</li>
+            </ul>
+        </details>
+        <details open class="footer-info">
+            <summary><h3>Інформація</h3></summary>
+            <ul>
+                <a href=""><li>Карта сайту</li></a>
+                <a href=""><li>Команда</li></a>
+                <a href=""><li>Новини</li></a>
+            </ul>
+        </details>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
